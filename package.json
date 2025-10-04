@@ -1,0 +1,18 @@
+{
+  "name": "ostad-assignment-3",
+  "version": "1.0.0",
+  "description": "Simple blog backend project using Node.js & Express.  \r Stores data in memory (no database).",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "uuid": "^13.0.0"
+  }
+}
